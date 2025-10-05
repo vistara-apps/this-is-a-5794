@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(240, 10%, 12%);
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(240, 8%, 20%);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(270, 85%, 60%);
+}
+
+/* Audio element styling */
+audio {
+  width: 100%;
+  background: hsl(240, 10%, 12%);
+  border-radius: 8px;
+}
+
+/* Waveform container */
+.waveform-container {
+  background: hsl(240, 10%, 12%);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Button focus styles */
+button:focus-visible {
+  outline: 2px solid hsl(270, 85%, 60%);
+  outline-offset: 2px;
+}
+
+/* Loading spinner */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
